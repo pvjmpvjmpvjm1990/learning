@@ -1,5 +1,5 @@
 a=5
 b=8
-result=a+b
-
+result=a
+print(result)
 print("learning git Branching")
